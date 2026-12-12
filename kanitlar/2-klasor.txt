@@ -1,0 +1,2 @@
+drwxrwxr-x 2 osama kulup 4096 Dec 12 18:31 /srv/kulup
+kulup:x:1001:osama
